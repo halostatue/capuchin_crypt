@@ -9,16 +9,17 @@
 - code :: <https://github.com/halostatue/capuchin_crypt>
 - issues :: <https://github.com/halostatue/capuchin_crypt/issues>
 
-An in-memory persistent cache for Gleam. Expensive to update, cheap to read. In
-Erlang, this uses `persistent_term`; in JavaScript, values are stored in a
+An in-memory persistent cache for Gleam. Expensive to update, cheap to read.
+In Erlang, this uses `persistent_term`; in JavaScript, values are stored in a
 module level `Map`.
 
-If you think you need this, think again — you probably don't. As the warning at
-the top of [`persistent_term`][pterm] says:
+If you think you need this, think again — you probably don't. As the warning
+at the top of [`persistent_term`][pterm] says:
 
 > Persistent terms is an advanced feature and is not a general replacement for
 > ETS tables. Before using persistent terms, make sure to fully understand the
-> consequence to system performance when updating or deleting persistent terms.
+> consequence to system performance when updating or deleting persistent
+> terms.
 
 This is something which is useful but fundamentally breaks the immutable data
 model of Gleam. This can be valuable, but should be used primarily for utility
@@ -32,7 +33,7 @@ This library is named after the fantastic [Capuchin Crypt][cripta] in Rome.
 ## Installation
 
 ```sh
-gleam add capuchin_crypt@1
+gleam add capuchin_crypt@2
 ```
 
 ## Example

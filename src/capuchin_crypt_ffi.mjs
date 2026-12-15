@@ -21,5 +21,14 @@ export function crypt_get(key) {
 
 export function crypt_put(key, value) {
   crypt.set(key, value);
-  return value;
+}
+
+export function crypt_put_new(key, value) {
+  if (crypt.has(key)) {
+    return Result$Error(undefined);
+  }
+
+  crypt.set(key, value);
+
+  return Result$Ok(undefined);
 }
