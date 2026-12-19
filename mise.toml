@@ -6,10 +6,7 @@ node = "24"
 [tasks.test]
 description = "Run tests on the Erlang and JavaScript targets"
 quiet = true
-run = [
-  "gleam test --target erlang",
-  "gleam test --target javascript",
-]
+run = ["gleam test --target erlang", "gleam test --target javascript"]
 
 [tasks.build]
 description = "Build the project"
@@ -26,7 +23,7 @@ description = "Format the source"
 quiet = true
 run = "gleam format"
 
-[tasks.format-check]
+[tasks."format:check"]
 description = "Check formatting of src and test"
 quiet = true
 run = "gleam format --check src test"
@@ -36,8 +33,8 @@ description = "Build the documentation"
 quiet = true
 run = "gleam docs build"
 
-[tasks.docs-open]
+[tasks."docs:open"]
 description = "Build the documentation and open it"
 quiet = true
 depends = ["docs"]
-run = "open build/dev/docs/capuchin_crypt/index.html"
+run = "open build/dev/docs/*/index.html"
